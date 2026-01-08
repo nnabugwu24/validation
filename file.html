@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <p>
+        <input type="file" id="file" onchange="Filevalidation()" />
+    </p>
+    <p id="size"></p>
+
+<!-- how to specify the type of a files that server accepts in HTML5-->
+ <!--
+  for MS DOC
+   <input type="file" name="" accept=".doc, .docx">
+   for video file
+   <input type="File" name "" accept="video/*">
+   note * is the wild card and it means that it accepts all video formats
+   for text or pdf
+   <input type="File" name="" accept=".pdf,.txt">
+   for audio file
+   <input type="File" name="" accept="audio/*">
+   for image file
+   <input type="File" name="" accept="image/*">
+   for png,jpeg file
+   <input  type="File" name="" accept=".png,.jpg .jpeg">
+   to combine multiple files
+   <input type= "File" name="" accept="video/*,audio/*,.png,.pdf">
+
+-->
+   <form>
+    <label> Select a MSWord file:</label>
+    <input type="File" name="" accept=".doc,.docx">
+    <br>
+    <label> Select an Video file:</label>
+    <input type="File" name="" accept="video/*">
+    <br>
+    <label> select a pdf or text file:</label>
+    <input type ="File" name="" accept=".pdf,.txt">
+    <br>
+    <label> select a multiple file </label>
+    <input type="File" name="" accept="video/*, audio/*,.png,.pdf">
+      <input type="submit" name="">
+   </form>
+   HTML VIDEO                                                <!-- autoplay for automatic play, muted to play with volume-->
+   <video width="320" height="240" controls/autoplay/muted>  <!--controls attribute adds video controls like play pause and volume-->
+    <source src="movie.mp4" type="video/mp4">
+    <source src="movie.ogg" type="video/ogg">
+   </video>
+   <!-- how to create a download in html-->
+    <p>click on the web3school logos to download the image</p>
+    <a href="/images/myw3schoolsimage.jpg" download>
+        <img src="/images/myw3schoolsimage.jpg" alt="web3schools" width="104" height="142">
+    </a>
+<!--how to create a download button with icon-->
+    <!--Auto width-->
+    <button class="btn"><i class="fa fa-download"></i> Download </button>
+    <!--full width-->
+    <button class="btn" style="width: 100%;"><i class="fa fa-download"></i> Download</button>
+    <!-- how to add google icon-->
+     <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=material+icons">
+     <i class="material-icons"> cloud,favourit,computer,traffic</i>
+    <!--how to add font Awesome 4 icons-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css">
+    <i class="fa fa-cloud,heart,car,file,bars"></i>
+    <!-- how to add whatapp no on a website-->
+     create your own whatsapp 
+     https://wa.me/1xxxxxx<phone no>  omit any zero,brackets or dash
+     create whatapp chat button
+     <a aria-label="chat on whatapp"
+      href="https://wa.me/1xxxxxx"> <img alt="chat on whatsAPP" src="WhatsAPPButtonGreenLarge.svg"/> </a>                
+    </body>
+<script src="file.js"></script>
+
+</html>
